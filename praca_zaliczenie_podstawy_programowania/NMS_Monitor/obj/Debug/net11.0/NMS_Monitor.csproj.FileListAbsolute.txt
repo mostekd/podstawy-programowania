@@ -1,0 +1,16 @@
+C:\Users\Dawid\Desktop\praca_zaliczenie_podstawy_programowania\NMS_Monitor\bin\Debug\net11.0\NMS_Monitor.exe
+C:\Users\Dawid\Desktop\praca_zaliczenie_podstawy_programowania\NMS_Monitor\bin\Debug\net11.0\NMS_Monitor.deps.json
+C:\Users\Dawid\Desktop\praca_zaliczenie_podstawy_programowania\NMS_Monitor\bin\Debug\net11.0\NMS_Monitor.runtimeconfig.json
+C:\Users\Dawid\Desktop\praca_zaliczenie_podstawy_programowania\NMS_Monitor\bin\Debug\net11.0\NMS_Monitor.runtimeconfig.dev.json
+C:\Users\Dawid\Desktop\praca_zaliczenie_podstawy_programowania\NMS_Monitor\bin\Debug\net11.0\NMS_Monitor.dll
+C:\Users\Dawid\Desktop\praca_zaliczenie_podstawy_programowania\NMS_Monitor\bin\Debug\net11.0\NMS_Monitor.pdb
+C:\Users\Dawid\Desktop\praca_zaliczenie_podstawy_programowania\NMS_Monitor\obj\Debug\net11.0\NMS_Monitor.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dawid\Desktop\praca_zaliczenie_podstawy_programowania\NMS_Monitor\obj\Debug\net11.0\NMS_Monitor.AssemblyInfoInputs.cache
+C:\Users\Dawid\Desktop\praca_zaliczenie_podstawy_programowania\NMS_Monitor\obj\Debug\net11.0\NMS_Monitor.AssemblyInfo.cs
+C:\Users\Dawid\Desktop\praca_zaliczenie_podstawy_programowania\NMS_Monitor\obj\Debug\net11.0\NMS_Monitor.csproj.CoreCompileInputs.cache
+C:\Users\Dawid\Desktop\praca_zaliczenie_podstawy_programowania\NMS_Monitor\obj\Debug\net11.0\NMS_Monitor.dll
+C:\Users\Dawid\Desktop\praca_zaliczenie_podstawy_programowania\NMS_Monitor\obj\Debug\net11.0\refint\NMS_Monitor.dll
+C:\Users\Dawid\Desktop\praca_zaliczenie_podstawy_programowania\NMS_Monitor\obj\Debug\net11.0\NMS_Monitor.pdb
+C:\Users\Dawid\Desktop\praca_zaliczenie_podstawy_programowania\NMS_Monitor\obj\Debug\net11.0\NMS_Monitor.genruntimeconfig.cache
+C:\Users\Dawid\Desktop\praca_zaliczenie_podstawy_programowania\NMS_Monitor\obj\Debug\net11.0\ref\NMS_Monitor.dll
+C:\Users\Dawid\Desktop\praca_zaliczenie_podstawy_programowania\NMS_Monitor\obj\Debug\net11.0\NMS_Moni.F7054FCA.Up2Date
