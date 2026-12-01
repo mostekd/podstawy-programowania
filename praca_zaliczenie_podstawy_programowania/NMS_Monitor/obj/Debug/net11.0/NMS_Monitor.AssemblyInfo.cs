@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("NMS_Monitor")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7ace8beedc4a2e7d97be631b6b368b9c78ec31d5")]
 [assembly: System.Reflection.AssemblyProductAttribute("NMS_Monitor")]
 [assembly: System.Reflection.AssemblyTitleAttribute("NMS_Monitor")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
